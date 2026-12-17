@@ -1,0 +1,5 @@
+{
+  "event": "intercom_chat",
+  "chat_action": "conversation_started",
+  "page_path": "/pricing/"
+}
